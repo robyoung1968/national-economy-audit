@@ -3,10 +3,10 @@
         "year": "2026",
         "gdp_nominal": 32512.37,
         "gdp_growth_real": 0.021103160628446003,
-        "trade_total": -938.0916,
-        "trade_goods": -1305.9072,
-        "trade_services": 367.818,
-        "trade_is_annualized": true
+        "trade_total": -781.743,
+        "trade_goods": -1088.256,
+        "trade_services": 306.515,
+        "trade_is_annualized": false
     },
     {
         "year": "2025",
